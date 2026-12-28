@@ -1,4 +1,5 @@
 import SwiftUI
+import Combine
 
 /// CAR-07.
 struct HistoryView: View {

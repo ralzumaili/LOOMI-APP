@@ -1,4 +1,5 @@
 import SwiftUI
+import Combine
 
 /// AAC-01 and AAC-02. Talk to LOOMI is shown in its place, locked, see FeatureAvailability.
 struct BoardView: View {
