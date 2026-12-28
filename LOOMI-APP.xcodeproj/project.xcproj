@@ -14,6 +14,12 @@
     { "kind": "folder", "path": "LOOMI-APP", "target-membership": [ "LOOMI-APP" ] },
     {
       "kind": "group",
+      "path": "Config",
+      "children": [
+        { "path": "Info.plist" },
+      ],
+    }, {
+      "kind": "group",
       "name": "Products",
       "children": [
         { "path": "<PRODUCTS>/LOOMI.app", "id": "A20C1E1130E10270008AE86C", "type": "wrapper.application", "index": false },
@@ -40,6 +46,7 @@
         "DEVELOPMENT_TEAM": "8ZS3D9KUNW",
         "ENABLE_PREVIEWS": "YES",
         "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "Config/Info.plist",
         "INFOPLIST_KEY_CFBundleDisplayName": "LOOMI",
         "INFOPLIST_KEY_UIApplicationSceneManifest_Generation": "YES",
         "INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents": "YES",
