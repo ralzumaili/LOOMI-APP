@@ -1,0 +1,349 @@
+{
+  "schemaVersion": 1,
+  "activityID": "ADL01",
+  "timerGroups": [
+    {
+      "id": "brushing",
+      "defaultSeconds": 120,
+      "allowedSeconds": [
+        60,
+        120,
+        180
+      ],
+      "nameKey": "activities.duration",
+      "noteKey": "activities.duration.note",
+      "finishedKey": "a11y.timer.finished"
+    }
+  ],
+  "steps": [
+    {
+      "stepID": "ADL01_S01",
+      "number": 1,
+      "screenID": "ACT-01",
+      "required": true,
+      "imageAsset": "adl01_01_collect_supplies",
+      "videoAsset": "adl01_01_collect_supplies",
+      "instruction": {
+        "ar": {
+          "masculine": "جيب الفرشاة والمعجون.",
+          "feminine": "جيبي الفرشاة والمعجون."
+        },
+        "en": "Get your toothbrush and toothpaste."
+      },
+      "instructionKeys": {
+        "masculine": "adl01.step.01.masculine",
+        "feminine": "adl01.step.01.feminine"
+      },
+      "shortName": {
+        "ar": "إحضار الأدوات",
+        "en": "Get supplies"
+      },
+      "shortNameKey": "adl01.step.01.short",
+      "imageDescription": {
+        "ar": "لومي ياخذ الفرشاة والمعجون من المغسلة",
+        "en": "LOOMI takes the toothbrush and toothpaste at the sink"
+      },
+      "audioLineID": "adl01_step01",
+      "timerGroup": null
+    },
+    {
+      "stepID": "ADL01_S02",
+      "number": 2,
+      "screenID": "ACT-02",
+      "required": true,
+      "imageAsset": "adl01_02_open_toothpaste",
+      "videoAsset": "adl01_02_open_toothpaste",
+      "instruction": {
+        "ar": {
+          "masculine": "افتح المعجون.",
+          "feminine": "افتحي المعجون."
+        },
+        "en": "Open the toothpaste."
+      },
+      "instructionKeys": {
+        "masculine": "adl01.step.02.masculine",
+        "feminine": "adl01.step.02.feminine"
+      },
+      "shortName": {
+        "ar": "فتح المعجون",
+        "en": "Open toothpaste"
+      },
+      "shortNameKey": "adl01.step.02.short",
+      "imageDescription": {
+        "ar": "يدين تفتح غطا المعجون",
+        "en": "Hands open the toothpaste cap"
+      },
+      "videoDescription": {
+        "ar": "لومي يفتح المعجون",
+        "en": "LOOMI opens the toothpaste"
+      },
+      "audioLineID": "adl01_step02",
+      "timerGroup": null
+    },
+    {
+      "stepID": "ADL01_S03",
+      "number": 3,
+      "screenID": "ACT-03",
+      "required": true,
+      "imageAsset": "adl01_03_apply_toothpaste",
+      "videoAsset": "adl01_03_apply_toothpaste",
+      "instruction": {
+        "ar": {
+          "masculine": "حط المعجون على الفرشاة.",
+          "feminine": "حطي المعجون على الفرشاة."
+        },
+        "en": "Put toothpaste on the brush."
+      },
+      "instructionKeys": {
+        "masculine": "adl01.step.03.masculine",
+        "feminine": "adl01.step.03.feminine"
+      },
+      "shortName": {
+        "ar": "وضع المعجون",
+        "en": "Apply toothpaste"
+      },
+      "shortNameKey": "adl01.step.03.short",
+      "imageDescription": {
+        "ar": "معجون ينحط على الفرشاة",
+        "en": "Toothpaste goes onto the brush"
+      },
+      "videoDescription": {
+        "ar": "لومي يحط المعجون على الفرشاة",
+        "en": "LOOMI puts toothpaste on the brush"
+      },
+      "audioLineID": "adl01_step03",
+      "timerGroup": null
+    },
+    {
+      "stepID": "ADL01_S04",
+      "number": 4,
+      "screenID": "ACT-04",
+      "required": true,
+      "imageAsset": "adl01_04_brush_outer",
+      "imagePlacement": "closeUp",
+      "videoAsset": "adl01_04_brush_outer",
+      "instruction": {
+        "ar": {
+          "masculine": "فرّش أسنانك من برا.",
+          "feminine": "فرّشي أسنانك من برا."
+        },
+        "en": "Brush the outside of your teeth."
+      },
+      "instructionKeys": {
+        "masculine": "adl01.step.04.masculine",
+        "feminine": "adl01.step.04.feminine"
+      },
+      "shortName": {
+        "ar": "تفريش الخارج",
+        "en": "Brush outside"
+      },
+      "shortNameKey": "adl01.step.04.short",
+      "imageDescription": {
+        "ar": "لومي يفرّش أسنانه من برا",
+        "en": "LOOMI brushes the outside of the teeth"
+      },
+      "audioLineID": "adl01_step04",
+      "timerGroup": "brushing"
+    },
+    {
+      "stepID": "ADL01_S05",
+      "number": 5,
+      "screenID": "ACT-05",
+      "required": true,
+      "imageAsset": "adl01_05_brush_inner",
+      "imagePlacement": "closeUp",
+      "videoAsset": "adl01_05_brush_inner",
+      "videoPlacement": "closeUp",
+      "instruction": {
+        "ar": {
+          "masculine": "فرّش أسنانك من داخل.",
+          "feminine": "فرّشي أسنانك من داخل."
+        },
+        "en": "Brush the inside of your teeth."
+      },
+      "instructionKeys": {
+        "masculine": "adl01.step.05.masculine",
+        "feminine": "adl01.step.05.feminine"
+      },
+      "shortName": {
+        "ar": "تفريش الداخل",
+        "en": "Brush inside"
+      },
+      "shortNameKey": "adl01.step.05.short",
+      "imageDescription": {
+        "ar": "لومي يفرّش أسنانه من داخل",
+        "en": "LOOMI brushes the inside of the teeth"
+      },
+      "audioLineID": "adl01_step05",
+      "timerGroup": "brushing"
+    },
+    {
+      "stepID": "ADL01_S06",
+      "number": 6,
+      "screenID": "ACT-06",
+      "required": true,
+      "imageAsset": "adl01_06_brush_chewing",
+      "imagePlacement": "closeUp",
+      "videoAsset": "adl01_06_brush_chewing",
+      "videoPlacement": "closeUp",
+      "instruction": {
+        "ar": {
+          "masculine": "فرّش أسنانك من فوق، مكان ما تمضغ.",
+          "feminine": "فرّشي أسنانك من فوق، مكان ما تمضغين."
+        },
+        "en": "Brush the chewing surfaces."
+      },
+      "instructionKeys": {
+        "masculine": "adl01.step.06.masculine",
+        "feminine": "adl01.step.06.feminine"
+      },
+      "shortName": {
+        "ar": "تفريش سطح المضغ",
+        "en": "Brush chewing side"
+      },
+      "shortNameKey": "adl01.step.06.short",
+      "imageDescription": {
+        "ar": "لومي يفرّش سطح المضغ",
+        "en": "LOOMI brushes the chewing surfaces"
+      },
+      "audioLineID": "adl01_step06",
+      "timerGroup": "brushing"
+    },
+    {
+      "stepID": "ADL01_S07",
+      "number": 7,
+      "screenID": "ACT-07",
+      "required": true,
+      "imageAsset": "adl01_07_spit",
+      "videoAsset": "adl01_07_spit",
+      "instruction": {
+        "ar": {
+          "masculine": "تفّل المعجون في المغسلة.",
+          "feminine": "تفّلي المعجون في المغسلة."
+        },
+        "en": "Spit the toothpaste into the sink."
+      },
+      "instructionKeys": {
+        "masculine": "adl01.step.07.masculine",
+        "feminine": "adl01.step.07.feminine"
+      },
+      "shortName": {
+        "ar": "التفل في المغسلة",
+        "en": "Spit"
+      },
+      "shortNameKey": "adl01.step.07.short",
+      "imageDescription": {
+        "ar": "لومي يتفل في المغسلة",
+        "en": "LOOMI spits into the sink"
+      },
+      "audioLineID": "adl01_step07",
+      "timerGroup": null
+    },
+    {
+      "stepID": "ADL01_S08",
+      "number": 8,
+      "screenID": "ACT-08",
+      "required": true,
+      "imageAsset": "adl01_08_rinse_brush",
+      "videoAsset": "adl01_08_rinse_brush",
+      "instruction": {
+        "ar": {
+          "masculine": "اغسل الفرشاة.",
+          "feminine": "اغسلي الفرشاة."
+        },
+        "en": "Rinse the toothbrush."
+      },
+      "instructionKeys": {
+        "masculine": "adl01.step.08.masculine",
+        "feminine": "adl01.step.08.feminine"
+      },
+      "shortName": {
+        "ar": "غسل الفرشاة",
+        "en": "Rinse brush"
+      },
+      "shortNameKey": "adl01.step.08.short",
+      "imageDescription": {
+        "ar": "لومي يغسل الفرشاة بالموية",
+        "en": "LOOMI rinses the toothbrush under water"
+      },
+      "audioLineID": "adl01_step08",
+      "timerGroup": null
+    },
+    {
+      "stepID": "ADL01_S09",
+      "number": 9,
+      "screenID": "ACT-09",
+      "required": true,
+      "imageAsset": "adl01_09_close_toothpaste",
+      "imagePlacement": "edgeToEdge",
+      "videoAsset": "adl01_09_close_toothpaste",
+      "instruction": {
+        "ar": {
+          "masculine": "سكّر المعجون.",
+          "feminine": "سكّري المعجون."
+        },
+        "en": "Close the toothpaste."
+      },
+      "instructionKeys": {
+        "masculine": "adl01.step.09.masculine",
+        "feminine": "adl01.step.09.feminine"
+      },
+      "shortName": {
+        "ar": "إغلاق المعجون",
+        "en": "Close toothpaste"
+      },
+      "shortNameKey": "adl01.step.09.short",
+      "imageDescription": {
+        "ar": "يدين تسكّر المعجون",
+        "en": "Hands close the toothpaste cap"
+      },
+      "videoDescription": {
+        "ar": "لومي يسكّر المعجون",
+        "en": "LOOMI closes the toothpaste"
+      },
+      "audioLineID": "adl01_step09",
+      "timerGroup": null
+    },
+    {
+      "stepID": "ADL01_S10",
+      "number": 10,
+      "screenID": "ACT-10",
+      "required": true,
+      "imageAsset": "adl01_10_return_supplies",
+      "videoAsset": "adl01_10_return_supplies",
+      "instruction": {
+        "ar": {
+          "masculine": "رجّع الفرشاة والمعجون مكانهم.",
+          "feminine": "رجّعي الفرشاة والمعجون مكانهم."
+        },
+        "en": "Put your toothbrush and toothpaste back."
+      },
+      "instructionKeys": {
+        "masculine": "adl01.step.10.masculine",
+        "feminine": "adl01.step.10.feminine"
+      },
+      "shortName": {
+        "ar": "إرجاع الأدوات",
+        "en": "Return supplies"
+      },
+      "shortNameKey": "adl01.step.10.short",
+      "imageDescription": {
+        "ar": "لومي يرجّع الفرشاة والمعجون مكانهم",
+        "en": "LOOMI puts the brush and toothpaste back"
+      },
+      "audioLineID": "adl01_step10",
+      "timerGroup": null
+    }
+  ],
+  "completion": {
+    "screenID": "ACT-11",
+    "messageKey": "completion.adl01.message",
+    "imageAsset": "loomi_celebrating",
+    "audioLineID": "adl01_complete",
+    "celebrationSound": "sfx_celebration"
+  },
+  "review": {
+    "openKey": "activities.steps.review",
+    "titleKey": "activities.review.title"
+  }
+}

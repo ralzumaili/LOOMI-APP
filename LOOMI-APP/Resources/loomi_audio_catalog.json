@@ -1,0 +1,3439 @@
+{
+ "schemaVersion": 2,
+ "script": "LOOMI V4.2 Arabic, Rev B",
+ "lines": [
+  {
+   "id": "voice_sample",
+   "number": "001",
+   "use": "mvp",
+   "text": {
+    "masculine": "السلام عليكم، أنا لومي.",
+    "feminine": "السلام عليكم، أنا لومي."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "001_voice_sample_ar_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "001_voice_sample_ar_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "home_greeting_morning",
+   "number": "002",
+   "use": "mvp",
+   "text": {
+    "masculine": "السلام عليكم، صباح الخير! كيف حالَك اليوم؟",
+    "feminine": "السلام عليكم، صباح الخير! كيف حالِك اليوم؟"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "002_home_greeting_morning_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "accepted"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "002_home_greeting_morning_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "accepted"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "002_home_greeting_morning_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "002_home_greeting_morning_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "home_greeting_evening",
+   "number": "003",
+   "use": "mvp",
+   "text": {
+    "masculine": "السلام عليكم، مساء الخير! كيف حالَك اليوم؟",
+    "feminine": "السلام عليكم، مساء الخير! كيف حالِك اليوم؟"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "003_home_greeting_evening_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "003_home_greeting_evening_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "003_home_greeting_evening_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "003_home_greeting_evening_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "home_greeting_night",
+   "number": "004",
+   "use": "mvp",
+   "text": {
+    "masculine": "السلام عليكم، تصبح على خييير!",
+    "feminine": "السلام عليكم، تصبحين على خييير!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "004_home_greeting_night_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "004_home_greeting_night_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "004_home_greeting_night_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "004_home_greeting_night_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "home_greeting",
+   "number": "005",
+   "use": "mvp",
+   "text": {
+    "masculine": "السلام عليكم، كيف حالَك اليوم؟",
+    "feminine": "السلام عليكم، كيف حالِك اليوم؟"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "005_home_greeting_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "005_home_greeting_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "005_home_greeting_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "005_home_greeting_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "home_empty",
+   "number": "006",
+   "use": "mvp",
+   "text": {
+    "masculine": "ما فيه أنشطة الحين. ممكن أحد من الأهل يضيف نشاط.",
+    "feminine": "ما فيه أنشطة الحين. ممكن أحد من الأهل يضيف نشاط."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "006_home_empty_ar_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "006_home_empty_ar_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "home_get_started",
+   "number": "007",
+   "use": "onHold",
+   "text": {
+    "masculine": "يلا نبدأ أنشطتنا اليومية.",
+    "feminine": "يلا نبدأ أنشطتنا اليومية."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "007_home_get_started_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "007_home_get_started_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "home_resume",
+   "number": "008",
+   "use": "onHold",
+   "text": {
+    "masculine": "يلا نكمّل من المكان اللي وقفنا فيه.",
+    "feminine": "يلا نكمّل من المكان اللي وقفنا فيه."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "008_home_resume_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "008_home_resume_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "onboarding_welcome",
+   "number": "009",
+   "use": "afterP0",
+   "text": {
+    "masculine": "أنا لومي، بساعدك في أنشطتك اليومية.",
+    "feminine": "أنا لومي، بساعدكِ في أنشطتك اليومية."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "009_onboarding_welcome_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "009_onboarding_welcome_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "009_onboarding_welcome_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "009_onboarding_welcome_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "adl01_intro",
+   "number": "010",
+   "use": "onHold",
+   "text": {
+    "masculine": "جاهز نبدأ تفريش الأسنان؟",
+    "feminine": "جاهزة نبدأ تفريش الأسنان؟"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "010_adl01_intro_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "010_adl01_intro_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "010_adl01_intro_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "010_adl01_intro_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "adl01_step01",
+   "number": "011",
+   "use": "mvp",
+   "text": {
+    "masculine": "جيب الفرشاة والمعجون.",
+    "feminine": "جيبي الفرشاة والمعجون."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "011_adl01_step01_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "011_adl01_step01_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "011_adl01_step01_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "011_adl01_step01_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "adl01_step02",
+   "number": "012",
+   "use": "mvp",
+   "text": {
+    "masculine": "افتح غطا المعجون.",
+    "feminine": "افتحي غطا المعجون."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "012_adl01_step02_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "012_adl01_step02_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "012_adl01_step02_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "012_adl01_step02_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "adl01_step03",
+   "number": "013",
+   "use": "mvp",
+   "text": {
+    "masculine": "حُطّ المعجون على شعيرات الفرشاة.",
+    "feminine": "حُطّي المعجون على شعيرات الفرشاة."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "013_adl01_step03_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "013_adl01_step03_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "013_adl01_step03_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "013_adl01_step03_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "adl01_step04",
+   "number": "014",
+   "use": "mvp",
+   "text": {
+    "masculine": "فرّش أسنانَك من برا، فوق وتحت.",
+    "feminine": "فرّشي أسنانِك من برا، فوق وتحت."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "014_adl01_step04_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "014_adl01_step04_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "014_adl01_step04_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "014_adl01_step04_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "adl01_step05",
+   "number": "015",
+   "use": "mvp",
+   "text": {
+    "masculine": "فرّش أسنانَك من داخل، فوق وتحت.",
+    "feminine": "فرّشي أسنانِك من داخل، فوق وتحت."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "015_adl01_step05_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "015_adl01_step05_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "015_adl01_step05_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "015_adl01_step05_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "adl01_step06",
+   "number": "016",
+   "use": "mvp",
+   "text": {
+    "masculine": "فرّش ضروسَك من جهة المضغ، فوق وتحت.",
+    "feminine": "فرّشي ضروسِك من جهة المضغ، فوق وتحت."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "016_adl01_step06_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "016_adl01_step06_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "016_adl01_step06_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "016_adl01_step06_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "adl01_step07",
+   "number": "017",
+   "use": "mvp",
+   "text": {
+    "masculine": "تفّل المعجون اللي في فمَك، في المغسلة.",
+    "feminine": "تفّلي المعجون اللي في فمِك، في المغسلة."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "017_adl01_step07_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "017_adl01_step07_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "017_adl01_step07_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "017_adl01_step07_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "adl01_step08",
+   "number": "018",
+   "use": "mvp",
+   "text": {
+    "masculine": "اغسل الفرشاة.",
+    "feminine": "اغسلي الفرشاة."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "018_adl01_step08_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "018_adl01_step08_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "018_adl01_step08_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "018_adl01_step08_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "adl01_step09",
+   "number": "019",
+   "use": "mvp",
+   "text": {
+    "masculine": "سكّر غطا المعجون.",
+    "feminine": "سكّري غطا المعجون."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "019_adl01_step09_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "019_adl01_step09_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "019_adl01_step09_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "019_adl01_step09_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "adl01_step10",
+   "number": "020",
+   "use": "mvp",
+   "text": {
+    "masculine": "رجّع الفرشاة والمعجون مكانهم.",
+    "feminine": "رجّعي الفرشاة والمعجون مكانهم."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "020_adl01_step10_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "020_adl01_step10_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "020_adl01_step10_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "020_adl01_step10_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "adl01_complete",
+   "number": "021",
+   "use": "mvp",
+   "text": {
+    "masculine": "كفو! خلصت تفريش أسنانَك!",
+    "feminine": "برافو! خلصتي تفريش أسنانِك!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "021_adl01_complete_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "021_adl01_complete_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "021_adl01_complete_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "021_adl01_complete_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "praise_shater",
+   "number": "022",
+   "use": "mvp",
+   "text": {
+    "masculine": "شااطر!",
+    "feminine": "شااطرة!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "022_praise_shater_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "022_praise_shater_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "022_praise_shater_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "022_praise_shater_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "praise_kafu",
+   "number": "023",
+   "use": "mvp",
+   "text": {
+    "masculine": "كفو!",
+    "feminine": "برافو!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "023_praise_kafu_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "023_praise_kafu_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "023_praise_bravo_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "023_praise_bravo_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "praise_excellent",
+   "number": "024",
+   "use": "mvp",
+   "text": {
+    "masculine": "ممتاز!",
+    "feminine": "ممتاز!"
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "024_praise_excellent_ar_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "024_praise_excellent_ar_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "praise_well_done",
+   "number": "025",
+   "use": "mvp",
+   "text": {
+    "masculine": "أحسنتَ!",
+    "feminine": "أحسنتِ!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "025_praise_well_done_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "025_praise_well_done_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "025_praise_well_done_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "025_praise_well_done_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "praise_hero",
+   "number": "026",
+   "use": "mvp",
+   "text": {
+    "masculine": "يا بطل!",
+    "feminine": "يا بطلة!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "026_praise_hero_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "026_praise_hero_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "026_praise_hero_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "026_praise_hero_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "praise_personal",
+   "number": "027",
+   "use": "mvp",
+   "text": {
+    "masculine": "رجّال!",
+    "feminine": "يا أجمل بنت!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "027_praise_personal_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "027_praise_personal_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "027_praise_personal_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "027_praise_personal_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "praise_personal_extra",
+   "number": "028",
+   "use": "mvp",
+   "text": {
+    "masculine": "يا نجم!",
+    "feminine": "يا قمر!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "028_praise_personal_extra_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "028_praise_personal_extra_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "028_praise_personal_extra_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "028_praise_personal_extra_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "praise_sweet",
+   "number": "029",
+   "use": "mvp",
+   "text": {
+    "masculine": "يا مبدع!",
+    "feminine": "يا حلوة!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "029_praise_sweet_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "029_praise_sweet_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "029_praise_sweet_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "029_praise_sweet_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "praise_mashaallah",
+   "number": "030",
+   "use": "mvp",
+   "text": {
+    "masculine": "شغلَك ممتاز!",
+    "feminine": "شغلِك ممتاز!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "030_praise_great_effort_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "030_praise_great_effort_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "030_praise_great_effort_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "030_praise_great_effort_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "praise_great_job",
+   "number": "031",
+   "use": "mvp",
+   "text": {
+    "masculine": "أبدعت!",
+    "feminine": "أبدعتي!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "031_praise_great_job_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "031_praise_great_job_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "031_praise_great_job_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "031_praise_great_job_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "praise_yasalam",
+   "number": "032",
+   "use": "mvp",
+   "text": {
+    "masculine": "يا سلام عليكَ!",
+    "feminine": "يا سلام عليكِ!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "032_praise_yasalam_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "032_praise_yasalam_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "032_praise_yasalam_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "032_praise_yasalam_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "praise_keep_going",
+   "number": "033",
+   "use": "afterP0",
+   "text": {
+    "masculine": "كمل، كذا ممتاز.",
+    "feminine": "كملي، كذا ممتاز."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "033_praise_keep_going_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "033_praise_keep_going_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "033_praise_keep_going_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "033_praise_keep_going_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "praise_step_done",
+   "number": "034",
+   "use": "afterP0",
+   "text": {
+    "masculine": "خلصت الخطوة، كفو!",
+    "feminine": "خلصتي الخطوة، برافو!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "034_praise_step_done_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "034_praise_step_done_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "034_praise_step_done_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "034_praise_step_done_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "praise_almost_done",
+   "number": "035",
+   "use": "afterP0",
+   "text": {
+    "masculine": "باقي شوي ونخلص.",
+    "feminine": "باقي شوي ونخلص."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "035_praise_almost_done_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "035_praise_almost_done_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "praise_independence",
+   "number": "036",
+   "use": "onHold",
+   "text": {
+    "masculine": "كفو، سويتها بنفسَك!",
+    "feminine": "برافو، سويتيها بنفسِك!"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "036_praise_independence_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "036_praise_independence_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "036_praise_independence_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "036_praise_independence_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "praise_try",
+   "number": "037",
+   "use": "onHold",
+   "text": {
+    "masculine": "حلو إنك حاولت.",
+    "feminine": "حلو إنك حاولتي."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "037_praise_try_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "037_praise_try_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "037_praise_try_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "037_praise_try_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "prompt_take_time",
+   "number": "038",
+   "use": "onHold",
+   "text": {
+    "masculine": "خذ راحتَك، مو لازم تستعجل.",
+    "feminine": "خذي راحتِك، مو لازم تستعجلين."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "038_prompt_take_time_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "038_prompt_take_time_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "038_prompt_take_time_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "038_prompt_take_time_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "prompt_try_again",
+   "number": "039",
+   "use": "onHold",
+   "text": {
+    "masculine": "ولا يهمك، خلّنا نعيد الخطوة بهدوء.",
+    "feminine": "ولا يهمك، خلّنا نعيد الخطوة بهدوء."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "039_prompt_try_again_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "039_prompt_try_again_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "prompt_show_again",
+   "number": "040",
+   "use": "onHold",
+   "text": {
+    "masculine": "أكيد، خلّنا نشوف الخطوة مرة ثانية.",
+    "feminine": "أكيد، خلّنا نشوف الخطوة مرة ثانية."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "040_prompt_show_again_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "040_prompt_show_again_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "prompt_more_help",
+   "number": "041",
+   "use": "onHold",
+   "text": {
+    "masculine": "إذا تحتاج مساعدة، تقدر تنادي أحد.",
+    "feminine": "إذا تحتاجين مساعدة، تقدرين تنادين أحد."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "041_prompt_more_help_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "041_prompt_more_help_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "041_prompt_more_help_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "041_prompt_more_help_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "activity_done_hint",
+   "number": "042",
+   "use": "onHold",
+   "text": {
+    "masculine": "إذا خلصت، اضغط على زر خلصت.",
+    "feminine": "إذا خلصتي، اضغطي على زر خلصت."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "042_activity_done_hint_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "042_activity_done_hint_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "042_activity_done_hint_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "042_activity_done_hint_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "activity_pause",
+   "number": "043",
+   "use": "afterP0",
+   "text": {
+    "masculine": "وقفنا شوي، خذ راحتَك.",
+    "feminine": "وقفنا شوي، خذي راحتِك."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "043_activity_pause_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "043_activity_pause_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "043_activity_pause_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "043_activity_pause_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "activity_resume",
+   "number": "044",
+   "use": "afterP0",
+   "text": {
+    "masculine": "يلا نكمّل من نفس الخطوة.",
+    "feminine": "يلا نكمّل من نفس الخطوة."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "044_activity_resume_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "044_activity_resume_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "activity_stop",
+   "number": "045",
+   "use": "afterP0",
+   "text": {
+    "masculine": "أكيد، نوقف الحين.",
+    "feminine": "أكيد، نوقف الحين."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "045_activity_stop_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "045_activity_stop_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "timer_done",
+   "number": "046",
+   "use": "onHold",
+   "text": {
+    "masculine": "خلص الوقت.",
+    "feminine": "خلص الوقت."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "046_timer_done_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "046_timer_done_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_ask_feeling",
+   "number": "047",
+   "use": "mvp",
+   "text": {
+    "masculine": "كيف تحس اليوم؟",
+    "feminine": "كيف تحسين اليوم؟"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "047_aac_ask_feeling_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "047_aac_ask_feeling_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "047_aac_ask_feeling_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "047_aac_ask_feeling_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_feel_happy",
+   "number": "048",
+   "use": "mvp",
+   "text": {
+    "masculine": "أنا مبسوط.",
+    "feminine": "أنا مبسوطة."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "048_aac_feel_happy_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "048_aac_feel_happy_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "048_aac_feel_happy_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "048_aac_feel_happy_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_feel_sad",
+   "number": "049",
+   "use": "mvp",
+   "text": {
+    "masculine": "أنا حزين.",
+    "feminine": "أنا حزينة."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "049_aac_feel_sad_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "049_aac_feel_sad_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "049_aac_feel_sad_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "049_aac_feel_sad_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_feel_upset",
+   "number": "050",
+   "use": "mvp",
+   "text": {
+    "masculine": "أنا متضايق.",
+    "feminine": "أنا متضايقة."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "050_aac_feel_upset_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "050_aac_feel_upset_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "050_aac_feel_upset_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "050_aac_feel_upset_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_feel_scared",
+   "number": "051",
+   "use": "mvp",
+   "text": {
+    "masculine": "أنا خايف.",
+    "feminine": "أنا خايفة."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "051_aac_feel_scared_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "051_aac_feel_scared_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "051_aac_feel_scared_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "051_aac_feel_scared_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_feel_tired",
+   "number": "052",
+   "use": "mvp",
+   "text": {
+    "masculine": "أنا تعبان.",
+    "feminine": "أنا تعبانة."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "052_aac_feel_tired_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "052_aac_feel_tired_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "052_aac_feel_tired_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "052_aac_feel_tired_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_feel_sleepy",
+   "number": "053",
+   "use": "mvp",
+   "text": {
+    "masculine": "فيني نوم.",
+    "feminine": "فيني نوم."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "053_aac_feel_sleepy_ar_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "053_aac_feel_sleepy_ar_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_support_happy",
+   "number": "054",
+   "use": "onHold",
+   "text": {
+    "masculine": "يسعدني إنك مبسوط اليوم.",
+    "feminine": "يسعدني إنك مبسوطة اليوم."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "054_aac_support_happy_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "054_aac_support_happy_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "054_aac_support_happy_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "054_aac_support_happy_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_support_sad",
+   "number": "055",
+   "use": "onHold",
+   "text": {
+    "masculine": "أفهم إنك حزين، تقدر تتكلم معي إذا ودّك.",
+    "feminine": "أفهم إنك حزينة، تقدرين تتكلمين معي إذا ودّك."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "055_aac_support_sad_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "055_aac_support_sad_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "055_aac_support_sad_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "055_aac_support_sad_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_support_upset",
+   "number": "056",
+   "use": "onHold",
+   "text": {
+    "masculine": "أنا معَك، تقدر تنادي أحد إذا تحتاج مساعدة.",
+    "feminine": "أنا معِك، تقدرين تنادين أحد إذا تحتاجين مساعدة."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "056_aac_support_upset_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "056_aac_support_upset_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "056_aac_support_upset_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "056_aac_support_upset_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_support_scared",
+   "number": "057",
+   "use": "onHold",
+   "text": {
+    "masculine": "أنا معَك، تقدر تنادي أحد قريب منك.",
+    "feminine": "أنا معِك، تقدرين تنادين أحد قريب منك."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "057_aac_support_scared_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "057_aac_support_scared_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "057_aac_support_scared_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "057_aac_support_scared_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_support_tired",
+   "number": "058",
+   "use": "onHold",
+   "text": {
+    "masculine": "خذ راحتَك، تقدر ترتاح شوي.",
+    "feminine": "خذي راحتِك، تقدرين ترتاحين شوي."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "058_aac_support_tired_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "058_aac_support_tired_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "058_aac_support_tired_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "058_aac_support_tired_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_support_sleepy",
+   "number": "059",
+   "use": "onHold",
+   "text": {
+    "masculine": "فهمت عليكَ، فيك نوم.",
+    "feminine": "فهمت عليكِ، فيكِ نوم."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "059_aac_support_sleepy_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "059_aac_support_sleepy_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "059_aac_support_sleepy_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "059_aac_support_sleepy_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_support_offer_talk",
+   "number": "060",
+   "use": "onHold",
+   "text": {
+    "masculine": "إذا ودّك تتكلم معي، اضغط على أتكلم.",
+    "feminine": "إذا ودّك تتكلمين معي، اضغطي على أتكلم."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "060_aac_support_offer_talk_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "060_aac_support_offer_talk_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "060_aac_support_offer_talk_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "060_aac_support_offer_talk_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_support_offer_person",
+   "number": "061",
+   "use": "onHold",
+   "text": {
+    "masculine": "إذا تحتاج أحد، اضغط على أبي أحد.",
+    "feminine": "إذا تحتاجين أحد، اضغطي على أبي أحد."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "061_aac_support_offer_person_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "061_aac_support_offer_person_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "061_aac_support_offer_person_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "061_aac_support_offer_person_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_support_thanks",
+   "number": "062",
+   "use": "onHold",
+   "text": {
+    "masculine": "شكرًا إنك قلت لي وش تحس فيه.",
+    "feminine": "شكرًا إنك قلتي لي وش تحسين فيه."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "062_aac_support_thanks_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "062_aac_support_thanks_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "062_aac_support_thanks_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "062_aac_support_thanks_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_need_toothache",
+   "number": "063",
+   "use": "mvp",
+   "text": {
+    "masculine": "يعوّرني سِنّي.",
+    "feminine": "يعوّرني سِنّي."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "063_aac_need_toothache_ar_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "063_aac_need_toothache_ar_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_need_dont_understand",
+   "number": "064",
+   "use": "mvp",
+   "text": {
+    "masculine": "ما فهمت.",
+    "feminine": "ما فهمت."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "064_aac_need_dont_understand_ar_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "064_aac_need_dont_understand_ar_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_need_no_toothbrush",
+   "number": "065",
+   "use": "mvp",
+   "text": {
+    "masculine": "ما ألقى الفرشاة.",
+    "feminine": "ما ألقى الفرشاة."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "065_aac_need_no_toothbrush_ar_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "065_aac_need_no_toothbrush_ar_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_need_no_toothpaste",
+   "number": "066",
+   "use": "mvp",
+   "text": {
+    "masculine": "ما ألقى المعجون.",
+    "feminine": "ما ألقى المعجون."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "066_aac_need_no_toothpaste_ar_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "066_aac_need_no_toothpaste_ar_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_need_toothpaste_empty",
+   "number": "067",
+   "use": "mvp",
+   "text": {
+    "masculine": "خَلَص المعجون.",
+    "feminine": "خَلَص المعجون."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "067_aac_need_toothpaste_empty_ar_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "067_aac_need_toothpaste_empty_ar_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_need_show_me",
+   "number": "068",
+   "use": "mvp",
+   "text": {
+    "masculine": "ورّني كيف.",
+    "feminine": "ورّني كيف."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "068_aac_need_show_me_ar_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "068_aac_need_show_me_ar_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_need_repeat",
+   "number": "069",
+   "use": "onHold",
+   "text": {
+    "masculine": "عيدها لي.",
+    "feminine": "عيدها لي."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "069_aac_need_repeat_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "069_aac_need_repeat_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_need_toothpaste",
+   "number": "070",
+   "use": "onHold",
+   "text": {
+    "masculine": "أحتاج معجون.",
+    "feminine": "أحتاج معجون."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "070_aac_need_toothpaste_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "070_aac_need_toothpaste_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_need_toothbrush",
+   "number": "071",
+   "use": "onHold",
+   "text": {
+    "masculine": "أحتاج فرشاة.",
+    "feminine": "أحتاج فرشاة."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "071_aac_need_toothbrush_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "071_aac_need_toothbrush_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_need_break",
+   "number": "072",
+   "use": "onHold",
+   "text": {
+    "masculine": "أبي أرتاح شوي.",
+    "feminine": "أبي أرتاح شوي."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "072_aac_need_break_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "072_aac_need_break_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "help_toothache",
+   "number": "073",
+   "use": "afterP0",
+   "text": {
+    "masculine": "تقدر توقف وتنادي أحد يساعدك.",
+    "feminine": "تقدرين توقفين وتنادين أحد يساعدكِ."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "073_help_toothache_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "073_help_toothache_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "073_help_toothache_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "073_help_toothache_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "help_dont_understand",
+   "number": "074",
+   "use": "afterP0",
+   "text": {
+    "masculine": "ولا يهمك، نقدر نعيد الخطوة.",
+    "feminine": "ولا يهمكِ، نقدر نعيد الخطوة."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "074_help_dont_understand_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "074_help_dont_understand_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "074_help_dont_understand_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "074_help_dont_understand_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "help_find_toothbrush",
+   "number": "075",
+   "use": "afterP0",
+   "text": {
+    "masculine": "تقدر تنادي أحد يساعدك تلقى الفرشاة.",
+    "feminine": "تقدرين تنادين أحد يساعدكِ تلقين الفرشاة."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "075_help_find_toothbrush_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "075_help_find_toothbrush_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "075_help_find_toothbrush_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "075_help_find_toothbrush_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "help_find_toothpaste",
+   "number": "076",
+   "use": "afterP0",
+   "text": {
+    "masculine": "تقدر تنادي أحد يساعدك تلقى المعجون.",
+    "feminine": "تقدرين تنادين أحد يساعدكِ تلقين المعجون."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "076_help_find_toothpaste_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "076_help_find_toothpaste_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "076_help_find_toothpaste_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "076_help_find_toothpaste_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "help_empty_toothpaste",
+   "number": "077",
+   "use": "afterP0",
+   "text": {
+    "masculine": "تقدر تطلب معجون ثاني.",
+    "feminine": "تقدرين تطلبين معجون ثاني."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "077_help_empty_toothpaste_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "077_help_empty_toothpaste_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "077_help_empty_toothpaste_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "077_help_empty_toothpaste_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_get_someone",
+   "number": "078",
+   "use": "mvp",
+   "text": {
+    "masculine": "أبي أحد يساعدني.",
+    "feminine": "أبي أحد يساعدني."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "078_aac_get_someone_ar_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "078_aac_get_someone_ar_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_reassure",
+   "number": "079",
+   "use": "mvp",
+   "text": {
+    "masculine": "ما فيه مشكلة، تقدر تنادي ماما أو بابا أو أختَك أو أخوك.",
+    "feminine": "ما فيه مشكلة، تقدرين تنادين ماما أو بابا أو أختِك أو أخوك."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "079_aac_reassure_ar_m_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "079_aac_reassure_ar_m_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "079_aac_reassure_ar_f_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "079_aac_reassure_ar_f_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "aac_call_mom",
+   "number": "080",
+   "use": "onHold",
+   "text": {
+    "masculine": "أبي ماما.",
+    "feminine": "أبي ماما."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "080_aac_call_mom_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "080_aac_call_mom_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_call_dad",
+   "number": "081",
+   "use": "onHold",
+   "text": {
+    "masculine": "أبي بابا.",
+    "feminine": "أبي بابا."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "081_aac_call_dad_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "081_aac_call_dad_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_call_sister",
+   "number": "082",
+   "use": "onHold",
+   "text": {
+    "masculine": "أبي أختي.",
+    "feminine": "أبي أختي."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "082_aac_call_sister_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "082_aac_call_sister_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_call_brother",
+   "number": "083",
+   "use": "onHold",
+   "text": {
+    "masculine": "أبي أخوي.",
+    "feminine": "أبي أخوي."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "083_aac_call_brother_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "083_aac_call_brother_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "aac_stop",
+   "number": "084",
+   "use": "mvp",
+   "text": {
+    "masculine": "أبي أوقف.",
+    "feminine": "أبي أوقف."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "084_aac_stop_ar_voice1.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "084_aac_stop_ar_voice2.m4a",
+     "accepted": true,
+     "approval": "batch-approved"
+    }
+   ]
+  },
+  {
+   "id": "talk_prompt",
+   "number": "085",
+   "use": "talk",
+   "text": {
+    "masculine": "أنا معَك، وش ودّك تقول؟",
+    "feminine": "أنا معِك، وش ودّك تقولين؟"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "085_talk_prompt_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "085_talk_prompt_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "085_talk_prompt_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "085_talk_prompt_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "talk_listening",
+   "number": "086",
+   "use": "afterP0",
+   "text": {
+    "masculine": "أسمعك.",
+    "feminine": "أسمعكِ."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "086_talk_listening_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "086_talk_listening_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "086_talk_listening_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "086_talk_listening_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "talk_wait",
+   "number": "087",
+   "use": "afterP0",
+   "text": {
+    "masculine": "لحظة شوي.",
+    "feminine": "لحظة شوي."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "087_talk_wait_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "087_talk_wait_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "talk_repeat",
+   "number": "088",
+   "use": "onHold",
+   "text": {
+    "masculine": "تقدر تعيد كلامك؟",
+    "feminine": "تقدرين تعيدين كلامك؟"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "088_talk_repeat_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "088_talk_repeat_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "088_talk_repeat_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "088_talk_repeat_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "talk_fallback",
+   "number": "089",
+   "use": "talk",
+   "text": {
+    "masculine": "ما فهمت الكلام زين. خلّنا نستخدم الصور.",
+    "feminine": "ما فهمت الكلام زين. خلّنا نستخدم الصور."
+   },
+   "files": [
+    {
+     "form": "shared",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "089_talk_fallback_ar_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "shared",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "089_talk_fallback_ar_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "talk_confirm",
+   "number": "090",
+   "use": "afterP0",
+   "text": {
+    "masculine": "هل هذا اللي تقصده؟",
+    "feminine": "هل هذا اللي تقصدينه؟"
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "090_talk_confirm_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "090_talk_confirm_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "090_talk_confirm_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "090_talk_confirm_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  },
+  {
+   "id": "talk_thanks",
+   "number": "091",
+   "use": "onHold",
+   "text": {
+    "masculine": "شكرًا إنك تكلمت معي.",
+    "feminine": "شكرًا إنك تكلمتي معي."
+   },
+   "files": [
+    {
+     "form": "masculine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "091_talk_thanks_ar_m_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "masculine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "091_talk_thanks_ar_m_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice1",
+     "locale": "ar-SA",
+     "name": "091_talk_thanks_ar_f_voice1.m4a",
+     "accepted": false,
+     "approval": "pending"
+    },
+    {
+     "form": "feminine",
+     "voice": "voice2",
+     "locale": "ar-SA",
+     "name": "091_talk_thanks_ar_f_voice2.m4a",
+     "accepted": false,
+     "approval": "pending"
+    }
+   ]
+  }
+ ]
+}
