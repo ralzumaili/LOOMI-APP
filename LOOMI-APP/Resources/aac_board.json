@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 2,
+  "note": "addsHelpRecord applies only while an activity session is open. The part named home applies only on the board opened from Home.",
+  "contexts": {
+    "home": {
+      "screenID": "AAC-02",
+      "headingKey": "aac.group.feel",
+      "questionKey": {
+        "masculine": "aac.home.question.masculine",
+        "feminine": "aac.home.question.feminine"
+      },
+      "groups": [
+        "feelings"
+      ],
+      "stop": false,
+      "getSomeone": true,
+      "talk": true
+    },
+    "activity": {
+      "screenID": "AAC-01",
+      "opensOn": "needs",
+      "groups": [
+        "needs",
+        "feelings"
+      ],
+      "stop": true,
+      "getSomeone": true,
+      "talk": true
+    }
+  },
+  "items": [
+    {
+      "id": "need_toothache",
+      "group": "needs",
+      "imageAsset": "aac_toothache",
+      "tileKey": {
+        "masculine": "aac.need.toothache",
+        "feminine": "aac.need.toothache"
+      },
+      "phraseKey": {
+        "masculine": "aac.need.toothache",
+        "feminine": "aac.need.toothache"
+      },
+      "audioLineID": "aac_need_toothache",
+      "addsHelpRecord": false,
+      "contexts": [
+        "activity"
+      ]
+    },
+    {
+      "id": "need_dont_understand",
+      "group": "needs",
+      "imageAsset": "aac_dont_understand",
+      "tileKey": {
+        "masculine": "aac.need.dont_understand",
+        "feminine": "aac.need.dont_understand"
+      },
+      "phraseKey": {
+        "masculine": "aac.need.dont_understand",
+        "feminine": "aac.need.dont_understand"
+      },
+      "audioLineID": "aac_need_dont_understand",
+      "addsHelpRecord": false,
+      "contexts": [
+        "activity"
+      ]
+    },
+    {
+      "id": "need_no_toothbrush",
+      "group": "needs",
+      "imageAsset": "aac_cannot_find_toothbrush",
+      "tileKey": {
+        "masculine": "aac.need.no_toothbrush",
+        "feminine": "aac.need.no_toothbrush"
+      },
+      "phraseKey": {
+        "masculine": "aac.need.no_toothbrush",
+        "feminine": "aac.need.no_toothbrush"
+      },
+      "audioLineID": "aac_need_no_toothbrush",
+      "addsHelpRecord": false,
+      "contexts": [
+        "activity"
+      ]
+    },
+    {
+      "id": "need_no_toothpaste",
+      "group": "needs",
+      "imageAsset": "aac_cannot_find_toothpaste",
+      "tileKey": {
+        "masculine": "aac.need.no_toothpaste",
+        "feminine": "aac.need.no_toothpaste"
+      },
+      "phraseKey": {
+        "masculine": "aac.need.no_toothpaste",
+        "feminine": "aac.need.no_toothpaste"
+      },
+      "audioLineID": "aac_need_no_toothpaste",
+      "addsHelpRecord": false,
+      "contexts": [
+        "activity"
+      ]
+    },
+    {
+      "id": "need_toothpaste_empty",
+      "group": "needs",
+      "imageAsset": "aac_toothpaste_finished",
+      "tileKey": {
+        "masculine": "aac.need.toothpaste_empty",
+        "feminine": "aac.need.toothpaste_empty"
+      },
+      "phraseKey": {
+        "masculine": "aac.need.toothpaste_empty",
+        "feminine": "aac.need.toothpaste_empty"
+      },
+      "audioLineID": "aac_need_toothpaste_empty",
+      "addsHelpRecord": false,
+      "contexts": [
+        "activity"
+      ]
+    },
+    {
+      "id": "need_show_me",
+      "group": "needs",
+      "imageAsset": "aac_show_me",
+      "tileKey": {
+        "masculine": "aac.need.show_me",
+        "feminine": "aac.need.show_me"
+      },
+      "phraseKey": {
+        "masculine": "aac.need.show_me",
+        "feminine": "aac.need.show_me"
+      },
+      "audioLineID": "aac_need_show_me",
+      "addsHelpRecord": false,
+      "contexts": [
+        "activity"
+      ]
+    },
+    {
+      "id": "feel_happy",
+      "group": "feelings",
+      "imageAsset": "aac_feeling_happy",
+      "tileKey": {
+        "masculine": "aac.feel.happy.masculine",
+        "feminine": "aac.feel.happy.feminine"
+      },
+      "phraseKey": {
+        "masculine": "aac.feel.happy.phrase.masculine",
+        "feminine": "aac.feel.happy.phrase.feminine"
+      },
+      "audioLineID": "aac_feel_happy",
+      "addsHelpRecord": false,
+      "contexts": [
+        "home",
+        "activity"
+      ],
+      "home": {
+        "savesTodayFeeling": true,
+        "staysOnBoard": true,
+        "supportKey": {
+          "masculine": "aac.support.happy.masculine",
+          "feminine": "aac.support.happy.feminine"
+        },
+        "supportAudioLineID": "aac_support_happy",
+        "supportIsOptional": true
+      }
+    },
+    {
+      "id": "feel_sad",
+      "group": "feelings",
+      "imageAsset": "aac_feeling_sad",
+      "tileKey": {
+        "masculine": "aac.feel.sad.masculine",
+        "feminine": "aac.feel.sad.feminine"
+      },
+      "phraseKey": {
+        "masculine": "aac.feel.sad.phrase.masculine",
+        "feminine": "aac.feel.sad.phrase.feminine"
+      },
+      "audioLineID": "aac_feel_sad",
+      "addsHelpRecord": false,
+      "contexts": [
+        "home",
+        "activity"
+      ],
+      "home": {
+        "savesTodayFeeling": true,
+        "staysOnBoard": true,
+        "supportKey": {
+          "masculine": "aac.support.sad.masculine",
+          "feminine": "aac.support.sad.feminine"
+        },
+        "supportAudioLineID": "aac_support_sad",
+        "supportIsOptional": true
+      }
+    },
+    {
+      "id": "feel_upset",
+      "group": "feelings",
+      "imageAsset": "aac_feeling_upset",
+      "tileKey": {
+        "masculine": "aac.feel.upset.masculine",
+        "feminine": "aac.feel.upset.feminine"
+      },
+      "phraseKey": {
+        "masculine": "aac.feel.upset.phrase.masculine",
+        "feminine": "aac.feel.upset.phrase.feminine"
+      },
+      "audioLineID": "aac_feel_upset",
+      "addsHelpRecord": false,
+      "contexts": [
+        "home",
+        "activity"
+      ],
+      "home": {
+        "savesTodayFeeling": true,
+        "staysOnBoard": true,
+        "supportKey": {
+          "masculine": "aac.support.upset.masculine",
+          "feminine": "aac.support.upset.feminine"
+        },
+        "supportAudioLineID": "aac_support_upset",
+        "supportIsOptional": true
+      }
+    },
+    {
+      "id": "feel_scared",
+      "group": "feelings",
+      "imageAsset": "aac_feeling_scared",
+      "tileKey": {
+        "masculine": "aac.feel.scared.masculine",
+        "feminine": "aac.feel.scared.feminine"
+      },
+      "phraseKey": {
+        "masculine": "aac.feel.scared.phrase.masculine",
+        "feminine": "aac.feel.scared.phrase.feminine"
+      },
+      "audioLineID": "aac_feel_scared",
+      "addsHelpRecord": false,
+      "contexts": [
+        "home",
+        "activity"
+      ],
+      "home": {
+        "savesTodayFeeling": true,
+        "staysOnBoard": true,
+        "supportKey": {
+          "masculine": "aac.support.scared.masculine",
+          "feminine": "aac.support.scared.feminine"
+        },
+        "supportAudioLineID": "aac_support_scared",
+        "supportIsOptional": true
+      }
+    },
+    {
+      "id": "feel_tired",
+      "group": "feelings",
+      "imageAsset": "aac_feeling_tired",
+      "tileKey": {
+        "masculine": "aac.feel.tired.masculine",
+        "feminine": "aac.feel.tired.feminine"
+      },
+      "phraseKey": {
+        "masculine": "aac.feel.tired.phrase.masculine",
+        "feminine": "aac.feel.tired.phrase.feminine"
+      },
+      "audioLineID": "aac_feel_tired",
+      "addsHelpRecord": false,
+      "contexts": [
+        "home",
+        "activity"
+      ],
+      "home": {
+        "savesTodayFeeling": true,
+        "staysOnBoard": true,
+        "supportKey": {
+          "masculine": "aac.support.tired.masculine",
+          "feminine": "aac.support.tired.feminine"
+        },
+        "supportAudioLineID": "aac_support_tired",
+        "supportIsOptional": true
+      }
+    },
+    {
+      "id": "feel_sleepy",
+      "group": "feelings",
+      "imageAsset": "aac_feeling_sleepy",
+      "tileKey": {
+        "masculine": "aac.feel.sleepy.masculine",
+        "feminine": "aac.feel.sleepy.feminine"
+      },
+      "phraseKey": {
+        "masculine": "aac.feel.sleepy.phrase.masculine",
+        "feminine": "aac.feel.sleepy.phrase.feminine"
+      },
+      "audioLineID": "aac_feel_sleepy",
+      "addsHelpRecord": false,
+      "contexts": [
+        "home",
+        "activity"
+      ],
+      "home": {
+        "savesTodayFeeling": true,
+        "staysOnBoard": true,
+        "supportKey": {
+          "masculine": "aac.support.sleepy.masculine",
+          "feminine": "aac.support.sleepy.feminine"
+        },
+        "supportAudioLineID": "aac_support_sleepy",
+        "supportIsOptional": true
+      }
+    },
+    {
+      "id": "get_someone",
+      "group": "always",
+      "imageAsset": "aac_human_help",
+      "tileKey": {
+        "masculine": "aac.help.tile",
+        "feminine": "aac.help.tile"
+      },
+      "phraseKey": {
+        "masculine": "aac.help.phrase",
+        "feminine": "aac.help.phrase"
+      },
+      "audioLineID": "aac_get_someone",
+      "addsHelpRecord": true,
+      "contexts": [
+        "home",
+        "activity"
+      ],
+      "home": {
+        "reassureKey": {
+          "masculine": "aac.help.reassure.masculine",
+          "feminine": "aac.help.reassure.feminine"
+        },
+        "reassureAudioLineID": "aac_reassure",
+        "reassureIsOptional": true
+      }
+    },
+    {
+      "id": "stop",
+      "group": "always",
+      "imageAsset": "aac_stop",
+      "tileKey": {
+        "masculine": "aac.stop.tile",
+        "feminine": "aac.stop.tile"
+      },
+      "phraseKey": {
+        "masculine": "aac.stop.phrase",
+        "feminine": "aac.stop.phrase"
+      },
+      "audioLineID": "aac_stop",
+      "addsHelpRecord": false,
+      "contexts": [
+        "activity"
+      ]
+    }
+  ]
+}

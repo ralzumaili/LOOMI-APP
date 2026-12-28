@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "activities": [
+    {
+      "activityID": "ADL01",
+      "defaultOrder": 1,
+      "availability": "implemented",
+      "nameKey": "activity.adl01.name",
+      "name": {
+        "ar": "تفريش الأسنان",
+        "en": "Brushing Teeth"
+      },
+      "iconAsset": "activity_adl01_icon",
+      "stepsFile": "brushing_teeth_steps"
+    },
+    {
+      "activityID": "ADL02",
+      "defaultOrder": 2,
+      "availability": "comingSoon",
+      "nameKey": "activity.adl02.name",
+      "name": {
+        "ar": "غسل اليدين",
+        "en": "Handwashing"
+      },
+      "iconAsset": null,
+      "stepsFile": null
+    },
+    {
+      "activityID": "ADL03",
+      "defaultOrder": 3,
+      "availability": "comingSoon",
+      "nameKey": "activity.adl03.name",
+      "name": {
+        "ar": "ارتداء الملابس",
+        "en": "Dressing"
+      },
+      "iconAsset": null,
+      "stepsFile": null
+    },
+    {
+      "activityID": "ADL04",
+      "defaultOrder": 4,
+      "availability": "comingSoon",
+      "nameKey": "activity.adl04.name",
+      "name": {
+        "ar": "لبس الحذاء",
+        "en": "Putting on shoes"
+      },
+      "iconAsset": null,
+      "stepsFile": null
+    },
+    {
+      "activityID": "ADL05",
+      "defaultOrder": 5,
+      "availability": "comingSoon",
+      "nameKey": "activity.adl05.name",
+      "name": {
+        "ar": "تمشيط الشعر",
+        "en": "Hair brushing"
+      },
+      "iconAsset": null,
+      "stepsFile": null
+    },
+    {
+      "activityID": "ADL06",
+      "defaultOrder": 6,
+      "availability": "comingSoon",
+      "nameKey": "activity.adl06.name",
+      "name": {
+        "ar": "تناول الطعام",
+        "en": "Eating"
+      },
+      "iconAsset": null,
+      "stepsFile": null
+    },
+    {
+      "activityID": "ADL07",
+      "defaultOrder": 7,
+      "availability": "comingSoon",
+      "nameKey": "activity.adl07.name",
+      "name": {
+        "ar": "الاستحمام",
+        "en": "Bathing"
+      },
+      "iconAsset": null,
+      "stepsFile": null
+    },
+    {
+      "activityID": "ADL08",
+      "defaultOrder": 8,
+      "availability": "comingSoon",
+      "nameKey": "activity.adl08.name",
+      "name": {
+        "ar": "غسل الوجه",
+        "en": "Face washing"
+      },
+      "iconAsset": null,
+      "stepsFile": null
+    },
+    {
+      "activityID": "ADL09",
+      "defaultOrder": 9,
+      "availability": "comingSoon",
+      "nameKey": "activity.adl09.name",
+      "name": {
+        "ar": "العناية أثناء الدورة الشهرية",
+        "en": "Menstrual care"
+      },
+      "iconAsset": null,
+      "stepsFile": null
+    }
+  ]
+}
