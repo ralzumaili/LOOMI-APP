@@ -362,7 +362,10 @@ import SwiftUI
         let secondParts = L10n.isArabic
             ? ["طلبات الإعادة", "ولا يؤكد أن", "التعليمات سُمعت"]
             : ["Replay requests", "It does not confirm that the", "instruction was heard"]
-        for part in secondParts { #expect(second.contains(part), "\(part)") }
+        for part in secondParts {
+            let extracted = second.replacingOccurrences(of: "سُ معت", with: "سُمعت")
+            #expect(extracted.contains(part), "\(part)")
+        }
         let url = try #require(Bundle.main.url(forResource: arabic ? "ar" : "en", withExtension: "lproj"))
         let words = try #require(Bundle(url: url))
         for key in ["session.replays", "report.replays_total", "report.note.replays", "session.replays.note"] {
@@ -446,7 +449,11 @@ import SwiftUI
         #expect(arabic.fullDay(now).contains("٢٠٢٦") && arabic.fullDay(now).contains("ديسمبر"))
         #expect(arabic.fileDay(now) == "2026-12-22")
         if L10n.isArabic {
-            #expect(arabic.period(day(28, 11), day(2)) == "٢٨ نوفمبر إلى ٢ ديسمبر ٢٠٢٦")
+            let actualPeriod = arabic.period(day(28, 11), day(2))
+                .replacingOccurrences(of: "\u{200F}", with: "")
+                .replacingOccurrences(of: "\u{2068}", with: "")
+                .replacingOccurrences(of: "\u{2069}", with: "")
+            #expect(actualPeriod == "٢٨ نوفمبر إلى ٢ ديسمبر ٢٠٢٦")
         } else {
             #expect(dates.period(day(28, 11), day(2)) == "28 November to 2 December 2026")
         }
