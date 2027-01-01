@@ -4,6 +4,7 @@ import SwiftUI
 struct ProfileVoiceView: View {
     @State var model: ProfileViewModel
     let changed: () -> Void
+    @AppStorage(AppLanguage.key) private var language = ""
     @FocusState private var isEditing: Bool
     @Environment(\.dynamicTypeSize) private var textSize
 
@@ -18,6 +19,14 @@ struct ProfileVoiceView: View {
             SettingsSection(header: "profile.voice.header", note: "profile.voice.note", lineInset: 68) {
                 ForEach(VoiceOption.allCases, id: \.self) { voice in
                     VoiceChoiceRow(voice: voice, isChosen: model.voice == voice, choose: { model.choose(voice) }, listen: { model.preview(voice) })
+                }
+            }
+            SettingsSection(header: "profile.language.header", note: "profile.language.note") {
+                ForEach(AppLanguage.allCases, id: \.self) { option in
+                    ChoiceRow(title: option == .ar ? "العربية" : "English",
+                              isChosen: (AppLanguage(rawValue: language) ?? .current) == option) {
+                        language = option.rawValue
+                    }.padding(.leading, 16)
                 }
             }
             SpokenLanguageNote()

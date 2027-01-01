@@ -34,6 +34,8 @@ import SwiftUI
 
 struct RootView: View {
     let app: AppDependencies
+    @AppStorage(AppLanguage.key) private var language = ""
+    private var chosen: AppLanguage { AppLanguage(rawValue: language) ?? .current }
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
@@ -50,6 +52,8 @@ struct RootView: View {
         }
         .background { LoomiColor.canvas.ignoresSafeArea() }
         .preferredColorScheme(app.appearance.colorScheme)
+        .environment(\.locale, chosen.locale)
+        .environment(\.layoutDirection, chosen.direction)
         .loomiHaptics(app.haptics, isInFront: !app.router.showsCaregiver)
         // LOOMI never speaks while nobody sees the app. Every screen can count on it.
         .onChange(of: scenePhase) { if scenePhase == .background { app.audio.stop() } }
@@ -59,6 +63,8 @@ struct RootView: View {
 /// The person's side. Home is the root.
 struct BeneficiaryView: View {
     let app: AppDependencies
+    @AppStorage(AppLanguage.key) private var language = ""
+        private var chosen: AppLanguage { AppLanguage(rawValue: language) ?? .current }
 
     var body: some View {
         @Bindable var router = app.router
@@ -83,8 +89,11 @@ struct BeneficiaryView: View {
                     }
                 }
         }
+        .id(language)
         .fullScreenCover(isPresented: Binding(get: { router.showsCaregiver }, set: { if !$0 { router.closeCaregiver() } })) {
             CaregiverView(app: app, close: router.closeCaregiver).preferredColorScheme(app.appearance.colorScheme)
+                .environment(\.locale, chosen.locale)
+                .environment(\.layoutDirection, chosen.direction)
         }
     }
 
