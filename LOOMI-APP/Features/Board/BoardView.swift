@@ -11,7 +11,7 @@ struct BoardView: View {
         GeometryReader { space in
             let layout = BoardLayout(size: space.size, isRegular: width == .regular)
             VStack(spacing: 0) {
-                BoardHeader(waitingStep: model.waitingStep, layout: layout, back: model.back, home: model.home)
+                BoardHeader(waitingStep: model.waitingStep, showsHome: !model.isHome, layout: layout, back: model.back, home: model.home)
                 if model.isHome { HomeFeelings(model: model, layout: layout) } else { ActivityBoard(model: model, layout: layout) }
             }
             .accessibilityElement(children: .contain)
@@ -48,6 +48,7 @@ struct BoardLayout {
 /// Back and Home, and which step waits.
 struct BoardHeader: View {
     var waitingStep: Int?
+    var showsHome = true
     let layout: BoardLayout
     let back: () -> Void, home: () -> Void
     var body: some View {
@@ -66,9 +67,11 @@ struct BoardHeader: View {
                     .accessibilityIdentifier("board.waiting")
                 Spacer()
             }
-            RoundIconButton(systemImage: "house.fill", label: "common.home", size: layout.headerButton, action: home)
-                .accessibilitySortPriority(1)
-                .accessibilityIdentifier("board.home")
+            if showsHome {
+                RoundIconButton(systemImage: "house.fill", label: "common.home", size: layout.headerButton, action: home)
+                    .accessibilitySortPriority(1)
+                    .accessibilityIdentifier("board.home")
+            }
         }
         .padding(.horizontal, layout.headerMargin)
         .padding(.top, layout.isRegular ? 10 : 6)
@@ -134,16 +137,33 @@ private struct HomeFeelings: View {
             if textSize.isAccessibilitySize {
                 VStack(spacing: 12) {
                     ScrollView { VStack(spacing: 0) { content } }.scrollIndicatorsFlash(onAppear: true)
-                    talk
+                    bottomButtons
                 }
                 .padding(.bottom, layout.bottom)
             } else {
-                VStack(spacing: 0) { content; Spacer(minLength: 12).frame(maxHeight: 24); talk; Spacer(minLength: 0) }.padding(.bottom, layout.bottom)
+                VStack(spacing: 0) { content; Spacer(minLength: 12).frame(maxHeight: 24); bottomButtons; Spacer(minLength: 0) }.padding(.bottom, layout.bottom)
+            
             }
         }
         .padding(.horizontal, layout.margin)
     }
+    private var bottomButtons: some View {
+        let height: CGFloat = layout.isWide ? 100 : layout.isRegular ? 110 : 84
+        return VStack(spacing: 10) {
+            Button(action: model.home) {
+                HStack(spacing: 14) {
+                    Image(systemName: "house.fill")
+                    Text("common.home")
+                }
+            }
+            .buttonStyle(LoomiPrimaryButtonStyle(height: height,
+                                                 font: (layout.isRegular ? Font.largeTitle : .title).bold(),
+                                                 radius: LoomiRadius.tile))
+            .accessibilityIdentifier("board.home")
 
+            talk
+        }
+    }
     @ViewBuilder private var content: some View {
         if layout.isWide {
             ZStack {
