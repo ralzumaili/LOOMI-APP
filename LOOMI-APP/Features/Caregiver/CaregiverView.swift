@@ -87,7 +87,7 @@ struct CaregiverSettingsView: View {
             case .profile:
                 ProfileVoiceView(model: ProfileViewModel(profiles: app.profiles, audio: app.audio, haptics: app.haptics), changed: model.touched)
             case .activities:
-                ActivitiesView(model: ActivitiesViewModel(activities: app.activities))
+                ActivitiesView(model: ActivitiesViewModel(activities: app.activities, profiles: app.profiles))
             case .activity(let id):
                 ActivitySettingsView(model: ActivitySettingsViewModel(activityID: id, activities: app.activities, preferences: app.preferences))
             case .reviewSteps(let id):
